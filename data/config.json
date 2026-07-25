@@ -1,0 +1,15 @@
+{
+  "sizeMode": "fit",
+  "width": 128,
+  "height": 128,
+  "maxWidth": 300,
+  "maxHeight": 300,
+  "paletteMode": "limited",
+  "paletteColorCount": 16,
+  "transparentMode": "blank",
+  "cellWidth": 2.5,
+  "rowHeight": 15,
+  "outputDirectory": "output",
+  "forceLargeFile": false
+}
+

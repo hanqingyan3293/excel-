@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-portable/
+target/
+src-tauri/target/
+*.log
+logs/*.log
+output/*.xlsx
+tests/output/**
+!tests/output/.gitkeep
+data/*.bak
+src-tauri/data/
+src-tauri/logs/
+src-tauri/output/

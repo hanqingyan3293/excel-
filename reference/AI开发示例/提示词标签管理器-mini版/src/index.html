@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>提示词标签管理器 mini</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== 顶部：搜索 + 添加 ===== -->
+  <header class="app-header">
+    <h1 class="app-title">📋 提示词标签管理器</h1>
+    <div class="app-actions">
+      <div class="search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" class="search-input" placeholder="搜索提示词...">
+      </div>
+      <button id="addBtn" class="btn btn-primary">+ 添加提示词</button>
+    </div>
+  </header>
+
+  <!-- ===== 标签筛选栏 ===== -->
+  <section class="tag-bar">
+    <button class="tag-filter active" data-tag="all">全部</button>
+    <!-- 动态标签由 JavaScript 生成 -->
+    <div id="tagList" class="tag-list"></div>
+  </section>
+
+  <!-- ===== 提示词卡片列表 ===== -->
+  <main id="cardList" class="card-list">
+    <!-- 卡片由 JavaScript 动态渲染 -->
+  </main>
+
+  <!-- ===== 添加 / 编辑弹窗 ===== -->
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modalTitle">添加提示词</h2>
+        <button id="modalCloseBtn" class="btn-close">&times;</button>
+      </div>
+      <form id="promptForm" class="modal-body">
+        <div class="form-group">
+          <label for="promptTitle">标题</label>
+          <input type="text" id="promptTitle" required placeholder="给提示词起个名字">
+        </div>
+        <div class="form-group">
+          <label for="promptContent">内容</label>
+          <textarea id="promptContent" rows="4" required placeholder="粘贴或输入提示词内容"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="promptTags">标签（逗号分隔）</label>
+          <input type="text" id="promptTags" placeholder="例如：代码, 测试, 翻译">
+        </div>
+        <div class="form-actions">
+          <button type="button" id="modalCancelBtn" class="btn btn-secondary">取消</button>
+          <button type="submit" id="modalSaveBtn" class="btn btn-primary">保存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
