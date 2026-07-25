@@ -48,4 +48,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $zip = Get-ChildItem -LiteralPath dist-portable -Filter 'ExcelPixelArtTool-windows-portable-v*.zip' | Select-Object -First 1
-          gh release create $env:GITHUB_REF_NAME $zip.FullName --title "Excel 像素画工具 $env:GITHUB_REF_NAME" --notes-file docs/release-notes/v0.1.0.md
+          $notes = "docs/release-notes/$env:GITHUB_REF_NAME.md"
+          if (-not (Test-Path -LiteralPath $notes)) {
+            $notes = "docs/release-notes/v0.1.0.md"
+          }
+          gh release create $env:GITHUB_REF_NAME $zip.FullName --title "Excel 像素画工具 $env:GITHUB_REF_NAME" --notes-file $notes

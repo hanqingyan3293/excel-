@@ -151,7 +151,7 @@ dist-portable/
 zip 文件会生成在：
 
 ```text
-dist-portable/ExcelPixelArtTool-windows-portable-v0.1.0.zip
+dist-portable/ExcelPixelArtTool-windows-portable-v0.1.1.zip
 ```
 
 ## 许可证

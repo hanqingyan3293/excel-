@@ -16,15 +16,7 @@ if (-not $resolvedPortableRoot.StartsWith($resolvedDistRoot, [System.StringCompa
 
 Push-Location $Root
 try {
-  npm run build
-}
-finally {
-  Pop-Location
-}
-
-Push-Location $TauriDir
-try {
-  cargo build --release
+  npm run tauri:build
 }
 finally {
   Pop-Location
